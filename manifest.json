@@ -70,18 +70,16 @@
     "2026-11-26": "2026-11-30T12:05:57+03:00",
     "2026-11-27": "2026-12-02T12:04:32+03:00",
     "2026-11-28": "2026-12-02T12:04:32+03:00",
-    "2026-11-29": "2026-12-02T12:04:32+03:00",
+    "2026-11-29": "2026-12-04T12:05:41+03:00",
     "2026-11-30": "2026-12-02T12:04:32+03:00",
-    "2026-12-02": "2026-12-02T12:04:32+03:00"
+    "2026-12-01": "2026-12-04T12:05:41+03:00",
+    "2026-12-02": "2026-12-04T12:05:41+03:00",
+    "2026-12-04": "2026-12-04T12:05:41+03:00"
   },
   "son_hatalar": {
-    "2026-11-27": "SOURCE_UNAVAILABLE: YTBS'ye bağlanılamadı. Kaynak yalnız Türkiye IP'lerinden yanıt veriyor; ytbs-sync Türkiye'deki bir makinede çalıştırılmalıdır.",
-    "2026-11-28": "SOURCE_UNAVAILABLE: YTBS'ye bağlanılamadı. Kaynak yalnız Türkiye IP'lerinden yanıt veriyor; ytbs-sync Türkiye'deki bir makinede çalıştırılmalıdır.",
-    "2026-11-29": "SOURCE_UNAVAILABLE: YTBS'ye bağlanılamadı. Kaynak yalnız Türkiye IP'lerinden yanıt veriyor; ytbs-sync Türkiye'deki bir makinede çalıştırılmalıdır.",
-    "2026-11-30": "SOURCE_UNAVAILABLE: YTBS'ye bağlanılamadı. Kaynak yalnız Türkiye IP'lerinden yanıt veriyor; ytbs-sync Türkiye'deki bir makinede çalıştırılmalıdır.",
-    "2026-12-01": "SOURCE_UNAVAILABLE: YTBS'ye bağlanılamadı. Kaynak yalnız Türkiye IP'lerinden yanıt veriyor; ytbs-sync Türkiye'deki bir makinede çalıştırılmalıdır.",
-    "2026-12-02": "SOURCE_UNAVAILABLE: YTBS'ye bağlanılamadı. Kaynak yalnız Türkiye IP'lerinden yanıt veriyor; ytbs-sync Türkiye'deki bir makinede çalıştırılmalıdır.",
-    "2026-12-03": "SOURCE_UNAVAILABLE: YTBS'ye bağlanılamadı. Kaynak yalnız Türkiye IP'lerinden yanıt veriyor; ytbs-sync Türkiye'deki bir makinede çalıştırılmalıdır."
+    "2026-11-28": "PARSING_ERROR: YTBS günlük rapor yerine XLSX olmayan içerik döndürdü.",
+    "2026-11-30": "PARSING_ERROR: YTBS günlük rapor yerine XLSX olmayan içerik döndürdü.",
+    "2026-12-03": "PARSING_ERROR: YTBS günlük rapor yerine XLSX olmayan içerik döndürdü."
   },
-  "son_senkron": "2026-12-03T14:59:47+03:00"
+  "son_senkron": "2026-12-04T12:05:41+03:00"
 }
