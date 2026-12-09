@@ -169,258 +169,513 @@ tarih,kurulus,kaynak,kurulu_guc_mw,cekim_zamani
 2026-12-02,Yap İşlet Devret Santralları,akarsu,16.0,2026-12-07T12:01:39+03:00
 2026-12-02,Yap İşlet Devret Santralları,gunes,0.0,2026-12-07T12:01:39+03:00
 2026-12-02,Yap İşlet Devret Santralları,ruzgar,0.0,2026-12-07T12:01:39+03:00
-2026-12-03,EÜAŞ Santralları,dogalgaz,4554.9,2026-12-07T12:02:57+03:00
-2026-12-03,EÜAŞ Santralları,lng,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,EÜAŞ Santralları,linyit,1804.0,2026-12-07T12:02:57+03:00
-2026-12-03,EÜAŞ Santralları,taskomur,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,EÜAŞ Santralları,asfaltitkomur,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,EÜAŞ Santralları,ithalkomur,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,EÜAŞ Santralları,fueloil,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,EÜAŞ Santralları,motorin,1.04,2026-12-07T12:02:57+03:00
-2026-12-03,EÜAŞ Santralları,nafta,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,EÜAŞ Santralları,lpg,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,EÜAŞ Santralları,atikisi,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,EÜAŞ Santralları,biyokutle,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,EÜAŞ Santralları,jeotermal,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,EÜAŞ Santralları,barajli,14377.7,2026-12-07T12:02:57+03:00
-2026-12-03,EÜAŞ Santralları,akarsu,75.38,2026-12-07T12:02:57+03:00
-2026-12-03,EÜAŞ Santralları,gunes,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,EÜAŞ Santralları,ruzgar,18.8,2026-12-07T12:02:57+03:00
-2026-12-03,İşletme Hakkı Devredilen Santrallar,dogalgaz,258.4,2026-12-07T12:02:57+03:00
-2026-12-03,İşletme Hakkı Devredilen Santrallar,lng,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,İşletme Hakkı Devredilen Santrallar,linyit,1355.0,2026-12-07T12:02:57+03:00
-2026-12-03,İşletme Hakkı Devredilen Santrallar,taskomur,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,İşletme Hakkı Devredilen Santrallar,asfaltitkomur,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,İşletme Hakkı Devredilen Santrallar,ithalkomur,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,İşletme Hakkı Devredilen Santrallar,fueloil,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,İşletme Hakkı Devredilen Santrallar,motorin,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,İşletme Hakkı Devredilen Santrallar,nafta,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,İşletme Hakkı Devredilen Santrallar,lpg,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,İşletme Hakkı Devredilen Santrallar,atikisi,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,İşletme Hakkı Devredilen Santrallar,biyokutle,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,İşletme Hakkı Devredilen Santrallar,jeotermal,15.0,2026-12-07T12:02:57+03:00
-2026-12-03,İşletme Hakkı Devredilen Santrallar,barajli,1006.505,2026-12-07T12:02:57+03:00
-2026-12-03,İşletme Hakkı Devredilen Santrallar,akarsu,642.715,2026-12-07T12:02:57+03:00
-2026-12-03,İşletme Hakkı Devredilen Santrallar,gunes,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,İşletme Hakkı Devredilen Santrallar,ruzgar,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Lisanssız Santrallar,dogalgaz,373.109,2026-12-07T12:02:57+03:00
-2026-12-03,Lisanssız Santrallar,lng,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Lisanssız Santrallar,linyit,14.385,2026-12-07T12:02:57+03:00
-2026-12-03,Lisanssız Santrallar,taskomur,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Lisanssız Santrallar,asfaltitkomur,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Lisanssız Santrallar,ithalkomur,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Lisanssız Santrallar,fueloil,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Lisanssız Santrallar,motorin,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Lisanssız Santrallar,nafta,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Lisanssız Santrallar,lpg,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Lisanssız Santrallar,atikisi,60.614,2026-12-07T12:02:57+03:00
-2026-12-03,Lisanssız Santrallar,biyokutle,83.347,2026-12-07T12:02:57+03:00
-2026-12-03,Lisanssız Santrallar,jeotermal,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Lisanssız Santrallar,barajli,1.4,2026-12-07T12:02:57+03:00
-2026-12-03,Lisanssız Santrallar,akarsu,37.38242,2026-12-07T12:02:57+03:00
-2026-12-03,Lisanssız Santrallar,gunes,26100.479491,2026-12-07T12:02:57+03:00
-2026-12-03,Lisanssız Santrallar,ruzgar,268.1724,2026-12-07T12:02:57+03:00
-2026-12-03,Serbest Üretim Şirketi Santralları,dogalgaz,19584.771,2026-12-07T12:02:57+03:00
-2026-12-03,Serbest Üretim Şirketi Santralları,lng,1.95,2026-12-07T12:02:57+03:00
-2026-12-03,Serbest Üretim Şirketi Santralları,linyit,7070.789,2026-12-07T12:02:57+03:00
-2026-12-03,Serbest Üretim Şirketi Santralları,taskomur,915.766,2026-12-07T12:02:57+03:00
-2026-12-03,Serbest Üretim Şirketi Santralları,asfaltitkomur,405.0,2026-12-07T12:02:57+03:00
-2026-12-03,Serbest Üretim Şirketi Santralları,ithalkomur,10465.65,2026-12-07T12:02:57+03:00
-2026-12-03,Serbest Üretim Şirketi Santralları,fueloil,229.612,2026-12-07T12:02:57+03:00
-2026-12-03,Serbest Üretim Şirketi Santralları,motorin,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Serbest Üretim Şirketi Santralları,nafta,4.736,2026-12-07T12:02:57+03:00
-2026-12-03,Serbest Üretim Şirketi Santralları,lpg,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Serbest Üretim Şirketi Santralları,atikisi,194.005,2026-12-07T12:02:57+03:00
-2026-12-03,Serbest Üretim Şirketi Santralları,biyokutle,2076.972,2026-12-07T12:02:57+03:00
-2026-12-03,Serbest Üretim Şirketi Santralları,jeotermal,1783.338,2026-12-07T12:02:57+03:00
-2026-12-03,Serbest Üretim Şirketi Santralları,barajli,8482.624,2026-12-07T12:02:57+03:00
-2026-12-03,Serbest Üretim Şirketi Santralları,akarsu,7664.259,2026-12-07T12:02:57+03:00
-2026-12-03,Serbest Üretim Şirketi Santralları,gunes,3501.428,2026-12-07T12:02:57+03:00
-2026-12-03,Serbest Üretim Şirketi Santralları,ruzgar,15495.246,2026-12-07T12:02:57+03:00
-2026-12-03,Yap İşlet Devret Santralları,dogalgaz,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Yap İşlet Devret Santralları,lng,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Yap İşlet Devret Santralları,linyit,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Yap İşlet Devret Santralları,taskomur,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Yap İşlet Devret Santralları,asfaltitkomur,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Yap İşlet Devret Santralları,ithalkomur,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Yap İşlet Devret Santralları,fueloil,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Yap İşlet Devret Santralları,motorin,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Yap İşlet Devret Santralları,nafta,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Yap İşlet Devret Santralları,lpg,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Yap İşlet Devret Santralları,atikisi,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Yap İşlet Devret Santralları,biyokutle,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Yap İşlet Devret Santralları,jeotermal,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Yap İşlet Devret Santralları,barajli,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Yap İşlet Devret Santralları,akarsu,16.0,2026-12-07T12:02:57+03:00
-2026-12-03,Yap İşlet Devret Santralları,gunes,0.0,2026-12-07T12:02:57+03:00
-2026-12-03,Yap İşlet Devret Santralları,ruzgar,0.0,2026-12-07T12:02:57+03:00
-2026-12-04,EÜAŞ Santralları,dogalgaz,4554.9,2026-12-07T12:03:54+03:00
-2026-12-04,EÜAŞ Santralları,lng,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,EÜAŞ Santralları,linyit,1804.0,2026-12-07T12:03:54+03:00
-2026-12-04,EÜAŞ Santralları,taskomur,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,EÜAŞ Santralları,asfaltitkomur,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,EÜAŞ Santralları,ithalkomur,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,EÜAŞ Santralları,fueloil,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,EÜAŞ Santralları,motorin,1.04,2026-12-07T12:03:54+03:00
-2026-12-04,EÜAŞ Santralları,nafta,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,EÜAŞ Santralları,lpg,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,EÜAŞ Santralları,atikisi,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,EÜAŞ Santralları,biyokutle,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,EÜAŞ Santralları,jeotermal,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,EÜAŞ Santralları,barajli,14377.7,2026-12-07T12:03:54+03:00
-2026-12-04,EÜAŞ Santralları,akarsu,75.38,2026-12-07T12:03:54+03:00
-2026-12-04,EÜAŞ Santralları,gunes,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,EÜAŞ Santralları,ruzgar,18.8,2026-12-07T12:03:54+03:00
-2026-12-04,İşletme Hakkı Devredilen Santrallar,dogalgaz,258.4,2026-12-07T12:03:54+03:00
-2026-12-04,İşletme Hakkı Devredilen Santrallar,lng,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,İşletme Hakkı Devredilen Santrallar,linyit,1355.0,2026-12-07T12:03:54+03:00
-2026-12-04,İşletme Hakkı Devredilen Santrallar,taskomur,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,İşletme Hakkı Devredilen Santrallar,asfaltitkomur,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,İşletme Hakkı Devredilen Santrallar,ithalkomur,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,İşletme Hakkı Devredilen Santrallar,fueloil,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,İşletme Hakkı Devredilen Santrallar,motorin,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,İşletme Hakkı Devredilen Santrallar,nafta,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,İşletme Hakkı Devredilen Santrallar,lpg,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,İşletme Hakkı Devredilen Santrallar,atikisi,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,İşletme Hakkı Devredilen Santrallar,biyokutle,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,İşletme Hakkı Devredilen Santrallar,jeotermal,15.0,2026-12-07T12:03:54+03:00
-2026-12-04,İşletme Hakkı Devredilen Santrallar,barajli,1006.505,2026-12-07T12:03:54+03:00
-2026-12-04,İşletme Hakkı Devredilen Santrallar,akarsu,642.715,2026-12-07T12:03:54+03:00
-2026-12-04,İşletme Hakkı Devredilen Santrallar,gunes,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,İşletme Hakkı Devredilen Santrallar,ruzgar,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Lisanssız Santrallar,dogalgaz,373.109,2026-12-07T12:03:54+03:00
-2026-12-04,Lisanssız Santrallar,lng,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Lisanssız Santrallar,linyit,14.385,2026-12-07T12:03:54+03:00
-2026-12-04,Lisanssız Santrallar,taskomur,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Lisanssız Santrallar,asfaltitkomur,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Lisanssız Santrallar,ithalkomur,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Lisanssız Santrallar,fueloil,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Lisanssız Santrallar,motorin,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Lisanssız Santrallar,nafta,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Lisanssız Santrallar,lpg,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Lisanssız Santrallar,atikisi,60.614,2026-12-07T12:03:54+03:00
-2026-12-04,Lisanssız Santrallar,biyokutle,83.347,2026-12-07T12:03:54+03:00
-2026-12-04,Lisanssız Santrallar,jeotermal,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Lisanssız Santrallar,barajli,1.4,2026-12-07T12:03:54+03:00
-2026-12-04,Lisanssız Santrallar,akarsu,37.38242,2026-12-07T12:03:54+03:00
-2026-12-04,Lisanssız Santrallar,gunes,26100.479491,2026-12-07T12:03:54+03:00
-2026-12-04,Lisanssız Santrallar,ruzgar,268.1724,2026-12-07T12:03:54+03:00
-2026-12-04,Serbest Üretim Şirketi Santralları,dogalgaz,19584.771,2026-12-07T12:03:54+03:00
-2026-12-04,Serbest Üretim Şirketi Santralları,lng,1.95,2026-12-07T12:03:54+03:00
-2026-12-04,Serbest Üretim Şirketi Santralları,linyit,7070.789,2026-12-07T12:03:54+03:00
-2026-12-04,Serbest Üretim Şirketi Santralları,taskomur,915.766,2026-12-07T12:03:54+03:00
-2026-12-04,Serbest Üretim Şirketi Santralları,asfaltitkomur,405.0,2026-12-07T12:03:54+03:00
-2026-12-04,Serbest Üretim Şirketi Santralları,ithalkomur,10465.65,2026-12-07T12:03:54+03:00
-2026-12-04,Serbest Üretim Şirketi Santralları,fueloil,229.612,2026-12-07T12:03:54+03:00
-2026-12-04,Serbest Üretim Şirketi Santralları,motorin,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Serbest Üretim Şirketi Santralları,nafta,4.736,2026-12-07T12:03:54+03:00
-2026-12-04,Serbest Üretim Şirketi Santralları,lpg,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Serbest Üretim Şirketi Santralları,atikisi,194.005,2026-12-07T12:03:54+03:00
-2026-12-04,Serbest Üretim Şirketi Santralları,biyokutle,2076.972,2026-12-07T12:03:54+03:00
-2026-12-04,Serbest Üretim Şirketi Santralları,jeotermal,1783.338,2026-12-07T12:03:54+03:00
-2026-12-04,Serbest Üretim Şirketi Santralları,barajli,8482.624,2026-12-07T12:03:54+03:00
-2026-12-04,Serbest Üretim Şirketi Santralları,akarsu,7664.259,2026-12-07T12:03:54+03:00
-2026-12-04,Serbest Üretim Şirketi Santralları,gunes,3501.428,2026-12-07T12:03:54+03:00
-2026-12-04,Serbest Üretim Şirketi Santralları,ruzgar,15495.246,2026-12-07T12:03:54+03:00
-2026-12-04,Yap İşlet Devret Santralları,dogalgaz,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Yap İşlet Devret Santralları,lng,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Yap İşlet Devret Santralları,linyit,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Yap İşlet Devret Santralları,taskomur,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Yap İşlet Devret Santralları,asfaltitkomur,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Yap İşlet Devret Santralları,ithalkomur,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Yap İşlet Devret Santralları,fueloil,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Yap İşlet Devret Santralları,motorin,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Yap İşlet Devret Santralları,nafta,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Yap İşlet Devret Santralları,lpg,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Yap İşlet Devret Santralları,atikisi,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Yap İşlet Devret Santralları,biyokutle,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Yap İşlet Devret Santralları,jeotermal,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Yap İşlet Devret Santralları,barajli,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Yap İşlet Devret Santralları,akarsu,16.0,2026-12-07T12:03:54+03:00
-2026-12-04,Yap İşlet Devret Santralları,gunes,0.0,2026-12-07T12:03:54+03:00
-2026-12-04,Yap İşlet Devret Santralları,ruzgar,0.0,2026-12-07T12:03:54+03:00
-2026-12-06,EÜAŞ Santralları,dogalgaz,4554.9,2026-12-07T12:05:19+03:00
-2026-12-06,EÜAŞ Santralları,lng,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,EÜAŞ Santralları,linyit,1804.0,2026-12-07T12:05:19+03:00
-2026-12-06,EÜAŞ Santralları,taskomur,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,EÜAŞ Santralları,asfaltitkomur,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,EÜAŞ Santralları,ithalkomur,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,EÜAŞ Santralları,fueloil,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,EÜAŞ Santralları,motorin,1.04,2026-12-07T12:05:19+03:00
-2026-12-06,EÜAŞ Santralları,nafta,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,EÜAŞ Santralları,lpg,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,EÜAŞ Santralları,atikisi,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,EÜAŞ Santralları,biyokutle,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,EÜAŞ Santralları,jeotermal,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,EÜAŞ Santralları,barajli,14377.7,2026-12-07T12:05:19+03:00
-2026-12-06,EÜAŞ Santralları,akarsu,75.38,2026-12-07T12:05:19+03:00
-2026-12-06,EÜAŞ Santralları,gunes,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,EÜAŞ Santralları,ruzgar,18.8,2026-12-07T12:05:19+03:00
-2026-12-06,İşletme Hakkı Devredilen Santrallar,dogalgaz,258.4,2026-12-07T12:05:19+03:00
-2026-12-06,İşletme Hakkı Devredilen Santrallar,lng,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,İşletme Hakkı Devredilen Santrallar,linyit,1355.0,2026-12-07T12:05:19+03:00
-2026-12-06,İşletme Hakkı Devredilen Santrallar,taskomur,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,İşletme Hakkı Devredilen Santrallar,asfaltitkomur,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,İşletme Hakkı Devredilen Santrallar,ithalkomur,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,İşletme Hakkı Devredilen Santrallar,fueloil,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,İşletme Hakkı Devredilen Santrallar,motorin,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,İşletme Hakkı Devredilen Santrallar,nafta,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,İşletme Hakkı Devredilen Santrallar,lpg,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,İşletme Hakkı Devredilen Santrallar,atikisi,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,İşletme Hakkı Devredilen Santrallar,biyokutle,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,İşletme Hakkı Devredilen Santrallar,jeotermal,15.0,2026-12-07T12:05:19+03:00
-2026-12-06,İşletme Hakkı Devredilen Santrallar,barajli,1006.505,2026-12-07T12:05:19+03:00
-2026-12-06,İşletme Hakkı Devredilen Santrallar,akarsu,642.715,2026-12-07T12:05:19+03:00
-2026-12-06,İşletme Hakkı Devredilen Santrallar,gunes,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,İşletme Hakkı Devredilen Santrallar,ruzgar,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Lisanssız Santrallar,dogalgaz,373.109,2026-12-07T12:05:19+03:00
-2026-12-06,Lisanssız Santrallar,lng,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Lisanssız Santrallar,linyit,14.385,2026-12-07T12:05:19+03:00
-2026-12-06,Lisanssız Santrallar,taskomur,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Lisanssız Santrallar,asfaltitkomur,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Lisanssız Santrallar,ithalkomur,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Lisanssız Santrallar,fueloil,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Lisanssız Santrallar,motorin,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Lisanssız Santrallar,nafta,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Lisanssız Santrallar,lpg,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Lisanssız Santrallar,atikisi,60.614,2026-12-07T12:05:19+03:00
-2026-12-06,Lisanssız Santrallar,biyokutle,83.347,2026-12-07T12:05:19+03:00
-2026-12-06,Lisanssız Santrallar,jeotermal,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Lisanssız Santrallar,barajli,1.4,2026-12-07T12:05:19+03:00
-2026-12-06,Lisanssız Santrallar,akarsu,37.38242,2026-12-07T12:05:19+03:00
-2026-12-06,Lisanssız Santrallar,gunes,26100.479491,2026-12-07T12:05:19+03:00
-2026-12-06,Lisanssız Santrallar,ruzgar,268.1724,2026-12-07T12:05:19+03:00
-2026-12-06,Serbest Üretim Şirketi Santralları,dogalgaz,19584.771,2026-12-07T12:05:19+03:00
-2026-12-06,Serbest Üretim Şirketi Santralları,lng,1.95,2026-12-07T12:05:19+03:00
-2026-12-06,Serbest Üretim Şirketi Santralları,linyit,7070.789,2026-12-07T12:05:19+03:00
-2026-12-06,Serbest Üretim Şirketi Santralları,taskomur,915.766,2026-12-07T12:05:19+03:00
-2026-12-06,Serbest Üretim Şirketi Santralları,asfaltitkomur,405.0,2026-12-07T12:05:19+03:00
-2026-12-06,Serbest Üretim Şirketi Santralları,ithalkomur,10465.65,2026-12-07T12:05:19+03:00
-2026-12-06,Serbest Üretim Şirketi Santralları,fueloil,229.612,2026-12-07T12:05:19+03:00
-2026-12-06,Serbest Üretim Şirketi Santralları,motorin,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Serbest Üretim Şirketi Santralları,nafta,4.736,2026-12-07T12:05:19+03:00
-2026-12-06,Serbest Üretim Şirketi Santralları,lpg,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Serbest Üretim Şirketi Santralları,atikisi,194.005,2026-12-07T12:05:19+03:00
-2026-12-06,Serbest Üretim Şirketi Santralları,biyokutle,2076.972,2026-12-07T12:05:19+03:00
-2026-12-06,Serbest Üretim Şirketi Santralları,jeotermal,1783.338,2026-12-07T12:05:19+03:00
-2026-12-06,Serbest Üretim Şirketi Santralları,barajli,8482.624,2026-12-07T12:05:19+03:00
-2026-12-06,Serbest Üretim Şirketi Santralları,akarsu,7664.259,2026-12-07T12:05:19+03:00
-2026-12-06,Serbest Üretim Şirketi Santralları,gunes,3501.428,2026-12-07T12:05:19+03:00
-2026-12-06,Serbest Üretim Şirketi Santralları,ruzgar,15495.246,2026-12-07T12:05:19+03:00
-2026-12-06,Yap İşlet Devret Santralları,dogalgaz,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Yap İşlet Devret Santralları,lng,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Yap İşlet Devret Santralları,linyit,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Yap İşlet Devret Santralları,taskomur,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Yap İşlet Devret Santralları,asfaltitkomur,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Yap İşlet Devret Santralları,ithalkomur,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Yap İşlet Devret Santralları,fueloil,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Yap İşlet Devret Santralları,motorin,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Yap İşlet Devret Santralları,nafta,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Yap İşlet Devret Santralları,lpg,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Yap İşlet Devret Santralları,atikisi,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Yap İşlet Devret Santralları,biyokutle,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Yap İşlet Devret Santralları,jeotermal,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Yap İşlet Devret Santralları,barajli,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Yap İşlet Devret Santralları,akarsu,16.0,2026-12-07T12:05:19+03:00
-2026-12-06,Yap İşlet Devret Santralları,gunes,0.0,2026-12-07T12:05:19+03:00
-2026-12-06,Yap İşlet Devret Santralları,ruzgar,0.0,2026-12-07T12:05:19+03:00
+2026-12-03,EÜAŞ Santralları,dogalgaz,4554.9,2026-12-09T13:27:45+03:00
+2026-12-03,EÜAŞ Santralları,lng,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,EÜAŞ Santralları,linyit,1804.0,2026-12-09T13:27:45+03:00
+2026-12-03,EÜAŞ Santralları,taskomur,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,EÜAŞ Santralları,asfaltitkomur,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,EÜAŞ Santralları,ithalkomur,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,EÜAŞ Santralları,fueloil,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,EÜAŞ Santralları,motorin,1.04,2026-12-09T13:27:45+03:00
+2026-12-03,EÜAŞ Santralları,nafta,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,EÜAŞ Santralları,lpg,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,EÜAŞ Santralları,atikisi,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,EÜAŞ Santralları,biyokutle,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,EÜAŞ Santralları,jeotermal,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,EÜAŞ Santralları,barajli,14377.7,2026-12-09T13:27:45+03:00
+2026-12-03,EÜAŞ Santralları,akarsu,75.38,2026-12-09T13:27:45+03:00
+2026-12-03,EÜAŞ Santralları,gunes,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,EÜAŞ Santralları,ruzgar,18.8,2026-12-09T13:27:45+03:00
+2026-12-03,İşletme Hakkı Devredilen Santrallar,dogalgaz,258.4,2026-12-09T13:27:45+03:00
+2026-12-03,İşletme Hakkı Devredilen Santrallar,lng,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,İşletme Hakkı Devredilen Santrallar,linyit,1355.0,2026-12-09T13:27:45+03:00
+2026-12-03,İşletme Hakkı Devredilen Santrallar,taskomur,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,İşletme Hakkı Devredilen Santrallar,asfaltitkomur,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,İşletme Hakkı Devredilen Santrallar,ithalkomur,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,İşletme Hakkı Devredilen Santrallar,fueloil,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,İşletme Hakkı Devredilen Santrallar,motorin,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,İşletme Hakkı Devredilen Santrallar,nafta,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,İşletme Hakkı Devredilen Santrallar,lpg,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,İşletme Hakkı Devredilen Santrallar,atikisi,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,İşletme Hakkı Devredilen Santrallar,biyokutle,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,İşletme Hakkı Devredilen Santrallar,jeotermal,15.0,2026-12-09T13:27:45+03:00
+2026-12-03,İşletme Hakkı Devredilen Santrallar,barajli,1006.505,2026-12-09T13:27:45+03:00
+2026-12-03,İşletme Hakkı Devredilen Santrallar,akarsu,642.715,2026-12-09T13:27:45+03:00
+2026-12-03,İşletme Hakkı Devredilen Santrallar,gunes,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,İşletme Hakkı Devredilen Santrallar,ruzgar,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Lisanssız Santrallar,dogalgaz,373.109,2026-12-09T13:27:45+03:00
+2026-12-03,Lisanssız Santrallar,lng,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Lisanssız Santrallar,linyit,14.385,2026-12-09T13:27:45+03:00
+2026-12-03,Lisanssız Santrallar,taskomur,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Lisanssız Santrallar,asfaltitkomur,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Lisanssız Santrallar,ithalkomur,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Lisanssız Santrallar,fueloil,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Lisanssız Santrallar,motorin,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Lisanssız Santrallar,nafta,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Lisanssız Santrallar,lpg,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Lisanssız Santrallar,atikisi,60.614,2026-12-09T13:27:45+03:00
+2026-12-03,Lisanssız Santrallar,biyokutle,83.347,2026-12-09T13:27:45+03:00
+2026-12-03,Lisanssız Santrallar,jeotermal,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Lisanssız Santrallar,barajli,1.4,2026-12-09T13:27:45+03:00
+2026-12-03,Lisanssız Santrallar,akarsu,37.38242,2026-12-09T13:27:45+03:00
+2026-12-03,Lisanssız Santrallar,gunes,26118.944321,2026-12-09T13:27:45+03:00
+2026-12-03,Lisanssız Santrallar,ruzgar,270.5224,2026-12-09T13:27:45+03:00
+2026-12-03,Serbest Üretim Şirketi Santralları,dogalgaz,19584.771,2026-12-09T13:27:45+03:00
+2026-12-03,Serbest Üretim Şirketi Santralları,lng,1.95,2026-12-09T13:27:45+03:00
+2026-12-03,Serbest Üretim Şirketi Santralları,linyit,7070.789,2026-12-09T13:27:45+03:00
+2026-12-03,Serbest Üretim Şirketi Santralları,taskomur,915.766,2026-12-09T13:27:45+03:00
+2026-12-03,Serbest Üretim Şirketi Santralları,asfaltitkomur,405.0,2026-12-09T13:27:45+03:00
+2026-12-03,Serbest Üretim Şirketi Santralları,ithalkomur,10465.65,2026-12-09T13:27:45+03:00
+2026-12-03,Serbest Üretim Şirketi Santralları,fueloil,229.612,2026-12-09T13:27:45+03:00
+2026-12-03,Serbest Üretim Şirketi Santralları,motorin,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Serbest Üretim Şirketi Santralları,nafta,4.736,2026-12-09T13:27:45+03:00
+2026-12-03,Serbest Üretim Şirketi Santralları,lpg,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Serbest Üretim Şirketi Santralları,atikisi,194.005,2026-12-09T13:27:45+03:00
+2026-12-03,Serbest Üretim Şirketi Santralları,biyokutle,2076.972,2026-12-09T13:27:45+03:00
+2026-12-03,Serbest Üretim Şirketi Santralları,jeotermal,1783.338,2026-12-09T13:27:45+03:00
+2026-12-03,Serbest Üretim Şirketi Santralları,barajli,8482.624,2026-12-09T13:27:45+03:00
+2026-12-03,Serbest Üretim Şirketi Santralları,akarsu,7664.259,2026-12-09T13:27:45+03:00
+2026-12-03,Serbest Üretim Şirketi Santralları,gunes,3501.428,2026-12-09T13:27:45+03:00
+2026-12-03,Serbest Üretim Şirketi Santralları,ruzgar,15495.246,2026-12-09T13:27:45+03:00
+2026-12-03,Yap İşlet Devret Santralları,dogalgaz,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Yap İşlet Devret Santralları,lng,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Yap İşlet Devret Santralları,linyit,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Yap İşlet Devret Santralları,taskomur,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Yap İşlet Devret Santralları,asfaltitkomur,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Yap İşlet Devret Santralları,ithalkomur,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Yap İşlet Devret Santralları,fueloil,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Yap İşlet Devret Santralları,motorin,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Yap İşlet Devret Santralları,nafta,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Yap İşlet Devret Santralları,lpg,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Yap İşlet Devret Santralları,atikisi,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Yap İşlet Devret Santralları,biyokutle,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Yap İşlet Devret Santralları,jeotermal,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Yap İşlet Devret Santralları,barajli,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Yap İşlet Devret Santralları,akarsu,16.0,2026-12-09T13:27:45+03:00
+2026-12-03,Yap İşlet Devret Santralları,gunes,0.0,2026-12-09T13:27:45+03:00
+2026-12-03,Yap İşlet Devret Santralları,ruzgar,0.0,2026-12-09T13:27:45+03:00
+2026-12-04,EÜAŞ Santralları,dogalgaz,4554.9,2026-12-09T13:28:03+03:00
+2026-12-04,EÜAŞ Santralları,lng,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,EÜAŞ Santralları,linyit,1804.0,2026-12-09T13:28:03+03:00
+2026-12-04,EÜAŞ Santralları,taskomur,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,EÜAŞ Santralları,asfaltitkomur,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,EÜAŞ Santralları,ithalkomur,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,EÜAŞ Santralları,fueloil,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,EÜAŞ Santralları,motorin,1.04,2026-12-09T13:28:03+03:00
+2026-12-04,EÜAŞ Santralları,nafta,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,EÜAŞ Santralları,lpg,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,EÜAŞ Santralları,atikisi,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,EÜAŞ Santralları,biyokutle,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,EÜAŞ Santralları,jeotermal,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,EÜAŞ Santralları,barajli,14377.7,2026-12-09T13:28:03+03:00
+2026-12-04,EÜAŞ Santralları,akarsu,75.38,2026-12-09T13:28:03+03:00
+2026-12-04,EÜAŞ Santralları,gunes,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,EÜAŞ Santralları,ruzgar,18.8,2026-12-09T13:28:03+03:00
+2026-12-04,İşletme Hakkı Devredilen Santrallar,dogalgaz,258.4,2026-12-09T13:28:03+03:00
+2026-12-04,İşletme Hakkı Devredilen Santrallar,lng,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,İşletme Hakkı Devredilen Santrallar,linyit,1355.0,2026-12-09T13:28:03+03:00
+2026-12-04,İşletme Hakkı Devredilen Santrallar,taskomur,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,İşletme Hakkı Devredilen Santrallar,asfaltitkomur,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,İşletme Hakkı Devredilen Santrallar,ithalkomur,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,İşletme Hakkı Devredilen Santrallar,fueloil,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,İşletme Hakkı Devredilen Santrallar,motorin,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,İşletme Hakkı Devredilen Santrallar,nafta,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,İşletme Hakkı Devredilen Santrallar,lpg,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,İşletme Hakkı Devredilen Santrallar,atikisi,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,İşletme Hakkı Devredilen Santrallar,biyokutle,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,İşletme Hakkı Devredilen Santrallar,jeotermal,15.0,2026-12-09T13:28:03+03:00
+2026-12-04,İşletme Hakkı Devredilen Santrallar,barajli,1006.505,2026-12-09T13:28:03+03:00
+2026-12-04,İşletme Hakkı Devredilen Santrallar,akarsu,642.715,2026-12-09T13:28:03+03:00
+2026-12-04,İşletme Hakkı Devredilen Santrallar,gunes,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,İşletme Hakkı Devredilen Santrallar,ruzgar,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Lisanssız Santrallar,dogalgaz,373.109,2026-12-09T13:28:03+03:00
+2026-12-04,Lisanssız Santrallar,lng,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Lisanssız Santrallar,linyit,14.385,2026-12-09T13:28:03+03:00
+2026-12-04,Lisanssız Santrallar,taskomur,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Lisanssız Santrallar,asfaltitkomur,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Lisanssız Santrallar,ithalkomur,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Lisanssız Santrallar,fueloil,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Lisanssız Santrallar,motorin,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Lisanssız Santrallar,nafta,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Lisanssız Santrallar,lpg,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Lisanssız Santrallar,atikisi,60.614,2026-12-09T13:28:03+03:00
+2026-12-04,Lisanssız Santrallar,biyokutle,83.347,2026-12-09T13:28:03+03:00
+2026-12-04,Lisanssız Santrallar,jeotermal,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Lisanssız Santrallar,barajli,1.4,2026-12-09T13:28:03+03:00
+2026-12-04,Lisanssız Santrallar,akarsu,37.38242,2026-12-09T13:28:03+03:00
+2026-12-04,Lisanssız Santrallar,gunes,26119.724971,2026-12-09T13:28:03+03:00
+2026-12-04,Lisanssız Santrallar,ruzgar,270.5224,2026-12-09T13:28:03+03:00
+2026-12-04,Serbest Üretim Şirketi Santralları,dogalgaz,19584.771,2026-12-09T13:28:03+03:00
+2026-12-04,Serbest Üretim Şirketi Santralları,lng,1.95,2026-12-09T13:28:03+03:00
+2026-12-04,Serbest Üretim Şirketi Santralları,linyit,7070.789,2026-12-09T13:28:03+03:00
+2026-12-04,Serbest Üretim Şirketi Santralları,taskomur,915.766,2026-12-09T13:28:03+03:00
+2026-12-04,Serbest Üretim Şirketi Santralları,asfaltitkomur,405.0,2026-12-09T13:28:03+03:00
+2026-12-04,Serbest Üretim Şirketi Santralları,ithalkomur,10465.65,2026-12-09T13:28:03+03:00
+2026-12-04,Serbest Üretim Şirketi Santralları,fueloil,229.612,2026-12-09T13:28:03+03:00
+2026-12-04,Serbest Üretim Şirketi Santralları,motorin,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Serbest Üretim Şirketi Santralları,nafta,4.736,2026-12-09T13:28:03+03:00
+2026-12-04,Serbest Üretim Şirketi Santralları,lpg,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Serbest Üretim Şirketi Santralları,atikisi,194.005,2026-12-09T13:28:03+03:00
+2026-12-04,Serbest Üretim Şirketi Santralları,biyokutle,2076.972,2026-12-09T13:28:03+03:00
+2026-12-04,Serbest Üretim Şirketi Santralları,jeotermal,1783.338,2026-12-09T13:28:03+03:00
+2026-12-04,Serbest Üretim Şirketi Santralları,barajli,8482.624,2026-12-09T13:28:03+03:00
+2026-12-04,Serbest Üretim Şirketi Santralları,akarsu,7664.259,2026-12-09T13:28:03+03:00
+2026-12-04,Serbest Üretim Şirketi Santralları,gunes,3501.428,2026-12-09T13:28:03+03:00
+2026-12-04,Serbest Üretim Şirketi Santralları,ruzgar,15495.246,2026-12-09T13:28:03+03:00
+2026-12-04,Yap İşlet Devret Santralları,dogalgaz,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Yap İşlet Devret Santralları,lng,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Yap İşlet Devret Santralları,linyit,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Yap İşlet Devret Santralları,taskomur,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Yap İşlet Devret Santralları,asfaltitkomur,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Yap İşlet Devret Santralları,ithalkomur,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Yap İşlet Devret Santralları,fueloil,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Yap İşlet Devret Santralları,motorin,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Yap İşlet Devret Santralları,nafta,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Yap İşlet Devret Santralları,lpg,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Yap İşlet Devret Santralları,atikisi,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Yap İşlet Devret Santralları,biyokutle,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Yap İşlet Devret Santralları,jeotermal,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Yap İşlet Devret Santralları,barajli,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Yap İşlet Devret Santralları,akarsu,16.0,2026-12-09T13:28:03+03:00
+2026-12-04,Yap İşlet Devret Santralları,gunes,0.0,2026-12-09T13:28:03+03:00
+2026-12-04,Yap İşlet Devret Santralları,ruzgar,0.0,2026-12-09T13:28:03+03:00
+2026-12-05,EÜAŞ Santralları,dogalgaz,4554.9,2026-12-09T13:28:56+03:00
+2026-12-05,EÜAŞ Santralları,lng,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,EÜAŞ Santralları,linyit,1804.0,2026-12-09T13:28:56+03:00
+2026-12-05,EÜAŞ Santralları,taskomur,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,EÜAŞ Santralları,asfaltitkomur,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,EÜAŞ Santralları,ithalkomur,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,EÜAŞ Santralları,fueloil,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,EÜAŞ Santralları,motorin,1.04,2026-12-09T13:28:56+03:00
+2026-12-05,EÜAŞ Santralları,nafta,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,EÜAŞ Santralları,lpg,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,EÜAŞ Santralları,atikisi,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,EÜAŞ Santralları,biyokutle,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,EÜAŞ Santralları,jeotermal,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,EÜAŞ Santralları,barajli,14377.7,2026-12-09T13:28:56+03:00
+2026-12-05,EÜAŞ Santralları,akarsu,75.38,2026-12-09T13:28:56+03:00
+2026-12-05,EÜAŞ Santralları,gunes,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,EÜAŞ Santralları,ruzgar,18.8,2026-12-09T13:28:56+03:00
+2026-12-05,İşletme Hakkı Devredilen Santrallar,dogalgaz,258.4,2026-12-09T13:28:56+03:00
+2026-12-05,İşletme Hakkı Devredilen Santrallar,lng,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,İşletme Hakkı Devredilen Santrallar,linyit,1355.0,2026-12-09T13:28:56+03:00
+2026-12-05,İşletme Hakkı Devredilen Santrallar,taskomur,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,İşletme Hakkı Devredilen Santrallar,asfaltitkomur,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,İşletme Hakkı Devredilen Santrallar,ithalkomur,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,İşletme Hakkı Devredilen Santrallar,fueloil,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,İşletme Hakkı Devredilen Santrallar,motorin,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,İşletme Hakkı Devredilen Santrallar,nafta,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,İşletme Hakkı Devredilen Santrallar,lpg,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,İşletme Hakkı Devredilen Santrallar,atikisi,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,İşletme Hakkı Devredilen Santrallar,biyokutle,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,İşletme Hakkı Devredilen Santrallar,jeotermal,15.0,2026-12-09T13:28:56+03:00
+2026-12-05,İşletme Hakkı Devredilen Santrallar,barajli,1006.505,2026-12-09T13:28:56+03:00
+2026-12-05,İşletme Hakkı Devredilen Santrallar,akarsu,642.715,2026-12-09T13:28:56+03:00
+2026-12-05,İşletme Hakkı Devredilen Santrallar,gunes,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,İşletme Hakkı Devredilen Santrallar,ruzgar,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Lisanssız Santrallar,dogalgaz,373.109,2026-12-09T13:28:56+03:00
+2026-12-05,Lisanssız Santrallar,lng,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Lisanssız Santrallar,linyit,14.385,2026-12-09T13:28:56+03:00
+2026-12-05,Lisanssız Santrallar,taskomur,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Lisanssız Santrallar,asfaltitkomur,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Lisanssız Santrallar,ithalkomur,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Lisanssız Santrallar,fueloil,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Lisanssız Santrallar,motorin,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Lisanssız Santrallar,nafta,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Lisanssız Santrallar,lpg,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Lisanssız Santrallar,atikisi,60.614,2026-12-09T13:28:56+03:00
+2026-12-05,Lisanssız Santrallar,biyokutle,83.347,2026-12-09T13:28:56+03:00
+2026-12-05,Lisanssız Santrallar,jeotermal,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Lisanssız Santrallar,barajli,1.4,2026-12-09T13:28:56+03:00
+2026-12-05,Lisanssız Santrallar,akarsu,37.38242,2026-12-09T13:28:56+03:00
+2026-12-05,Lisanssız Santrallar,gunes,26119.724971,2026-12-09T13:28:56+03:00
+2026-12-05,Lisanssız Santrallar,ruzgar,270.5224,2026-12-09T13:28:56+03:00
+2026-12-05,Serbest Üretim Şirketi Santralları,dogalgaz,19584.771,2026-12-09T13:28:56+03:00
+2026-12-05,Serbest Üretim Şirketi Santralları,lng,1.95,2026-12-09T13:28:56+03:00
+2026-12-05,Serbest Üretim Şirketi Santralları,linyit,7070.789,2026-12-09T13:28:56+03:00
+2026-12-05,Serbest Üretim Şirketi Santralları,taskomur,915.766,2026-12-09T13:28:56+03:00
+2026-12-05,Serbest Üretim Şirketi Santralları,asfaltitkomur,405.0,2026-12-09T13:28:56+03:00
+2026-12-05,Serbest Üretim Şirketi Santralları,ithalkomur,10465.65,2026-12-09T13:28:56+03:00
+2026-12-05,Serbest Üretim Şirketi Santralları,fueloil,229.612,2026-12-09T13:28:56+03:00
+2026-12-05,Serbest Üretim Şirketi Santralları,motorin,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Serbest Üretim Şirketi Santralları,nafta,4.736,2026-12-09T13:28:56+03:00
+2026-12-05,Serbest Üretim Şirketi Santralları,lpg,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Serbest Üretim Şirketi Santralları,atikisi,194.005,2026-12-09T13:28:56+03:00
+2026-12-05,Serbest Üretim Şirketi Santralları,biyokutle,2076.972,2026-12-09T13:28:56+03:00
+2026-12-05,Serbest Üretim Şirketi Santralları,jeotermal,1783.338,2026-12-09T13:28:56+03:00
+2026-12-05,Serbest Üretim Şirketi Santralları,barajli,8482.624,2026-12-09T13:28:56+03:00
+2026-12-05,Serbest Üretim Şirketi Santralları,akarsu,7664.259,2026-12-09T13:28:56+03:00
+2026-12-05,Serbest Üretim Şirketi Santralları,gunes,3501.428,2026-12-09T13:28:56+03:00
+2026-12-05,Serbest Üretim Şirketi Santralları,ruzgar,15495.246,2026-12-09T13:28:56+03:00
+2026-12-05,Yap İşlet Devret Santralları,dogalgaz,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Yap İşlet Devret Santralları,lng,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Yap İşlet Devret Santralları,linyit,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Yap İşlet Devret Santralları,taskomur,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Yap İşlet Devret Santralları,asfaltitkomur,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Yap İşlet Devret Santralları,ithalkomur,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Yap İşlet Devret Santralları,fueloil,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Yap İşlet Devret Santralları,motorin,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Yap İşlet Devret Santralları,nafta,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Yap İşlet Devret Santralları,lpg,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Yap İşlet Devret Santralları,atikisi,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Yap İşlet Devret Santralları,biyokutle,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Yap İşlet Devret Santralları,jeotermal,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Yap İşlet Devret Santralları,barajli,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Yap İşlet Devret Santralları,akarsu,16.0,2026-12-09T13:28:56+03:00
+2026-12-05,Yap İşlet Devret Santralları,gunes,0.0,2026-12-09T13:28:56+03:00
+2026-12-05,Yap İşlet Devret Santralları,ruzgar,0.0,2026-12-09T13:28:56+03:00
+2026-12-06,EÜAŞ Santralları,dogalgaz,4554.9,2026-12-09T13:30:03+03:00
+2026-12-06,EÜAŞ Santralları,lng,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,EÜAŞ Santralları,linyit,1804.0,2026-12-09T13:30:03+03:00
+2026-12-06,EÜAŞ Santralları,taskomur,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,EÜAŞ Santralları,asfaltitkomur,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,EÜAŞ Santralları,ithalkomur,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,EÜAŞ Santralları,fueloil,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,EÜAŞ Santralları,motorin,1.04,2026-12-09T13:30:03+03:00
+2026-12-06,EÜAŞ Santralları,nafta,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,EÜAŞ Santralları,lpg,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,EÜAŞ Santralları,atikisi,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,EÜAŞ Santralları,biyokutle,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,EÜAŞ Santralları,jeotermal,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,EÜAŞ Santralları,barajli,14377.7,2026-12-09T13:30:03+03:00
+2026-12-06,EÜAŞ Santralları,akarsu,75.38,2026-12-09T13:30:03+03:00
+2026-12-06,EÜAŞ Santralları,gunes,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,EÜAŞ Santralları,ruzgar,18.8,2026-12-09T13:30:03+03:00
+2026-12-06,İşletme Hakkı Devredilen Santrallar,dogalgaz,258.4,2026-12-09T13:30:03+03:00
+2026-12-06,İşletme Hakkı Devredilen Santrallar,lng,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,İşletme Hakkı Devredilen Santrallar,linyit,1355.0,2026-12-09T13:30:03+03:00
+2026-12-06,İşletme Hakkı Devredilen Santrallar,taskomur,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,İşletme Hakkı Devredilen Santrallar,asfaltitkomur,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,İşletme Hakkı Devredilen Santrallar,ithalkomur,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,İşletme Hakkı Devredilen Santrallar,fueloil,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,İşletme Hakkı Devredilen Santrallar,motorin,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,İşletme Hakkı Devredilen Santrallar,nafta,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,İşletme Hakkı Devredilen Santrallar,lpg,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,İşletme Hakkı Devredilen Santrallar,atikisi,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,İşletme Hakkı Devredilen Santrallar,biyokutle,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,İşletme Hakkı Devredilen Santrallar,jeotermal,15.0,2026-12-09T13:30:03+03:00
+2026-12-06,İşletme Hakkı Devredilen Santrallar,barajli,1006.505,2026-12-09T13:30:03+03:00
+2026-12-06,İşletme Hakkı Devredilen Santrallar,akarsu,642.715,2026-12-09T13:30:03+03:00
+2026-12-06,İşletme Hakkı Devredilen Santrallar,gunes,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,İşletme Hakkı Devredilen Santrallar,ruzgar,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Lisanssız Santrallar,dogalgaz,373.109,2026-12-09T13:30:03+03:00
+2026-12-06,Lisanssız Santrallar,lng,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Lisanssız Santrallar,linyit,14.385,2026-12-09T13:30:03+03:00
+2026-12-06,Lisanssız Santrallar,taskomur,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Lisanssız Santrallar,asfaltitkomur,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Lisanssız Santrallar,ithalkomur,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Lisanssız Santrallar,fueloil,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Lisanssız Santrallar,motorin,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Lisanssız Santrallar,nafta,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Lisanssız Santrallar,lpg,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Lisanssız Santrallar,atikisi,60.614,2026-12-09T13:30:03+03:00
+2026-12-06,Lisanssız Santrallar,biyokutle,83.347,2026-12-09T13:30:03+03:00
+2026-12-06,Lisanssız Santrallar,jeotermal,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Lisanssız Santrallar,barajli,1.4,2026-12-09T13:30:03+03:00
+2026-12-06,Lisanssız Santrallar,akarsu,37.38242,2026-12-09T13:30:03+03:00
+2026-12-06,Lisanssız Santrallar,gunes,26119.724971,2026-12-09T13:30:03+03:00
+2026-12-06,Lisanssız Santrallar,ruzgar,270.5224,2026-12-09T13:30:03+03:00
+2026-12-06,Serbest Üretim Şirketi Santralları,dogalgaz,19584.771,2026-12-09T13:30:03+03:00
+2026-12-06,Serbest Üretim Şirketi Santralları,lng,1.95,2026-12-09T13:30:03+03:00
+2026-12-06,Serbest Üretim Şirketi Santralları,linyit,7070.789,2026-12-09T13:30:03+03:00
+2026-12-06,Serbest Üretim Şirketi Santralları,taskomur,915.766,2026-12-09T13:30:03+03:00
+2026-12-06,Serbest Üretim Şirketi Santralları,asfaltitkomur,405.0,2026-12-09T13:30:03+03:00
+2026-12-06,Serbest Üretim Şirketi Santralları,ithalkomur,10465.65,2026-12-09T13:30:03+03:00
+2026-12-06,Serbest Üretim Şirketi Santralları,fueloil,229.612,2026-12-09T13:30:03+03:00
+2026-12-06,Serbest Üretim Şirketi Santralları,motorin,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Serbest Üretim Şirketi Santralları,nafta,4.736,2026-12-09T13:30:03+03:00
+2026-12-06,Serbest Üretim Şirketi Santralları,lpg,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Serbest Üretim Şirketi Santralları,atikisi,194.005,2026-12-09T13:30:03+03:00
+2026-12-06,Serbest Üretim Şirketi Santralları,biyokutle,2076.972,2026-12-09T13:30:03+03:00
+2026-12-06,Serbest Üretim Şirketi Santralları,jeotermal,1783.338,2026-12-09T13:30:03+03:00
+2026-12-06,Serbest Üretim Şirketi Santralları,barajli,8482.624,2026-12-09T13:30:03+03:00
+2026-12-06,Serbest Üretim Şirketi Santralları,akarsu,7664.259,2026-12-09T13:30:03+03:00
+2026-12-06,Serbest Üretim Şirketi Santralları,gunes,3501.428,2026-12-09T13:30:03+03:00
+2026-12-06,Serbest Üretim Şirketi Santralları,ruzgar,15495.246,2026-12-09T13:30:03+03:00
+2026-12-06,Yap İşlet Devret Santralları,dogalgaz,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Yap İşlet Devret Santralları,lng,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Yap İşlet Devret Santralları,linyit,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Yap İşlet Devret Santralları,taskomur,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Yap İşlet Devret Santralları,asfaltitkomur,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Yap İşlet Devret Santralları,ithalkomur,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Yap İşlet Devret Santralları,fueloil,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Yap İşlet Devret Santralları,motorin,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Yap İşlet Devret Santralları,nafta,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Yap İşlet Devret Santralları,lpg,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Yap İşlet Devret Santralları,atikisi,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Yap İşlet Devret Santralları,biyokutle,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Yap İşlet Devret Santralları,jeotermal,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Yap İşlet Devret Santralları,barajli,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Yap İşlet Devret Santralları,akarsu,16.0,2026-12-09T13:30:03+03:00
+2026-12-06,Yap İşlet Devret Santralları,gunes,0.0,2026-12-09T13:30:03+03:00
+2026-12-06,Yap İşlet Devret Santralları,ruzgar,0.0,2026-12-09T13:30:03+03:00
+2026-12-07,EÜAŞ Santralları,dogalgaz,4554.9,2026-12-09T13:30:36+03:00
+2026-12-07,EÜAŞ Santralları,lng,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,EÜAŞ Santralları,linyit,1804.0,2026-12-09T13:30:36+03:00
+2026-12-07,EÜAŞ Santralları,taskomur,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,EÜAŞ Santralları,asfaltitkomur,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,EÜAŞ Santralları,ithalkomur,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,EÜAŞ Santralları,fueloil,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,EÜAŞ Santralları,motorin,1.04,2026-12-09T13:30:36+03:00
+2026-12-07,EÜAŞ Santralları,nafta,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,EÜAŞ Santralları,lpg,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,EÜAŞ Santralları,atikisi,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,EÜAŞ Santralları,biyokutle,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,EÜAŞ Santralları,jeotermal,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,EÜAŞ Santralları,barajli,14377.7,2026-12-09T13:30:36+03:00
+2026-12-07,EÜAŞ Santralları,akarsu,75.38,2026-12-09T13:30:36+03:00
+2026-12-07,EÜAŞ Santralları,gunes,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,EÜAŞ Santralları,ruzgar,18.8,2026-12-09T13:30:36+03:00
+2026-12-07,İşletme Hakkı Devredilen Santrallar,dogalgaz,258.4,2026-12-09T13:30:36+03:00
+2026-12-07,İşletme Hakkı Devredilen Santrallar,lng,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,İşletme Hakkı Devredilen Santrallar,linyit,1355.0,2026-12-09T13:30:36+03:00
+2026-12-07,İşletme Hakkı Devredilen Santrallar,taskomur,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,İşletme Hakkı Devredilen Santrallar,asfaltitkomur,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,İşletme Hakkı Devredilen Santrallar,ithalkomur,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,İşletme Hakkı Devredilen Santrallar,fueloil,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,İşletme Hakkı Devredilen Santrallar,motorin,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,İşletme Hakkı Devredilen Santrallar,nafta,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,İşletme Hakkı Devredilen Santrallar,lpg,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,İşletme Hakkı Devredilen Santrallar,atikisi,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,İşletme Hakkı Devredilen Santrallar,biyokutle,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,İşletme Hakkı Devredilen Santrallar,jeotermal,15.0,2026-12-09T13:30:36+03:00
+2026-12-07,İşletme Hakkı Devredilen Santrallar,barajli,1006.505,2026-12-09T13:30:36+03:00
+2026-12-07,İşletme Hakkı Devredilen Santrallar,akarsu,642.715,2026-12-09T13:30:36+03:00
+2026-12-07,İşletme Hakkı Devredilen Santrallar,gunes,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,İşletme Hakkı Devredilen Santrallar,ruzgar,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Lisanssız Santrallar,dogalgaz,373.109,2026-12-09T13:30:36+03:00
+2026-12-07,Lisanssız Santrallar,lng,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Lisanssız Santrallar,linyit,14.385,2026-12-09T13:30:36+03:00
+2026-12-07,Lisanssız Santrallar,taskomur,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Lisanssız Santrallar,asfaltitkomur,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Lisanssız Santrallar,ithalkomur,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Lisanssız Santrallar,fueloil,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Lisanssız Santrallar,motorin,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Lisanssız Santrallar,nafta,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Lisanssız Santrallar,lpg,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Lisanssız Santrallar,atikisi,60.614,2026-12-09T13:30:36+03:00
+2026-12-07,Lisanssız Santrallar,biyokutle,83.347,2026-12-09T13:30:36+03:00
+2026-12-07,Lisanssız Santrallar,jeotermal,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Lisanssız Santrallar,barajli,1.4,2026-12-09T13:30:36+03:00
+2026-12-07,Lisanssız Santrallar,akarsu,37.38242,2026-12-09T13:30:36+03:00
+2026-12-07,Lisanssız Santrallar,gunes,26119.786971,2026-12-09T13:30:36+03:00
+2026-12-07,Lisanssız Santrallar,ruzgar,270.5224,2026-12-09T13:30:36+03:00
+2026-12-07,Serbest Üretim Şirketi Santralları,dogalgaz,19584.771,2026-12-09T13:30:36+03:00
+2026-12-07,Serbest Üretim Şirketi Santralları,lng,1.95,2026-12-09T13:30:36+03:00
+2026-12-07,Serbest Üretim Şirketi Santralları,linyit,7070.789,2026-12-09T13:30:36+03:00
+2026-12-07,Serbest Üretim Şirketi Santralları,taskomur,915.766,2026-12-09T13:30:36+03:00
+2026-12-07,Serbest Üretim Şirketi Santralları,asfaltitkomur,405.0,2026-12-09T13:30:36+03:00
+2026-12-07,Serbest Üretim Şirketi Santralları,ithalkomur,10465.65,2026-12-09T13:30:36+03:00
+2026-12-07,Serbest Üretim Şirketi Santralları,fueloil,229.612,2026-12-09T13:30:36+03:00
+2026-12-07,Serbest Üretim Şirketi Santralları,motorin,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Serbest Üretim Şirketi Santralları,nafta,4.736,2026-12-09T13:30:36+03:00
+2026-12-07,Serbest Üretim Şirketi Santralları,lpg,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Serbest Üretim Şirketi Santralları,atikisi,194.005,2026-12-09T13:30:36+03:00
+2026-12-07,Serbest Üretim Şirketi Santralları,biyokutle,2076.972,2026-12-09T13:30:36+03:00
+2026-12-07,Serbest Üretim Şirketi Santralları,jeotermal,1783.338,2026-12-09T13:30:36+03:00
+2026-12-07,Serbest Üretim Şirketi Santralları,barajli,8482.624,2026-12-09T13:30:36+03:00
+2026-12-07,Serbest Üretim Şirketi Santralları,akarsu,7664.259,2026-12-09T13:30:36+03:00
+2026-12-07,Serbest Üretim Şirketi Santralları,gunes,3501.428,2026-12-09T13:30:36+03:00
+2026-12-07,Serbest Üretim Şirketi Santralları,ruzgar,15495.246,2026-12-09T13:30:36+03:00
+2026-12-07,Yap İşlet Devret Santralları,dogalgaz,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Yap İşlet Devret Santralları,lng,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Yap İşlet Devret Santralları,linyit,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Yap İşlet Devret Santralları,taskomur,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Yap İşlet Devret Santralları,asfaltitkomur,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Yap İşlet Devret Santralları,ithalkomur,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Yap İşlet Devret Santralları,fueloil,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Yap İşlet Devret Santralları,motorin,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Yap İşlet Devret Santralları,nafta,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Yap İşlet Devret Santralları,lpg,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Yap İşlet Devret Santralları,atikisi,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Yap İşlet Devret Santralları,biyokutle,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Yap İşlet Devret Santralları,jeotermal,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Yap İşlet Devret Santralları,barajli,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Yap İşlet Devret Santralları,akarsu,16.0,2026-12-09T13:30:36+03:00
+2026-12-07,Yap İşlet Devret Santralları,gunes,0.0,2026-12-09T13:30:36+03:00
+2026-12-07,Yap İşlet Devret Santralları,ruzgar,0.0,2026-12-09T13:30:36+03:00
+2026-12-08,EÜAŞ Santralları,dogalgaz,4554.9,2026-12-09T13:31:25+03:00
+2026-12-08,EÜAŞ Santralları,lng,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,EÜAŞ Santralları,linyit,1804.0,2026-12-09T13:31:25+03:00
+2026-12-08,EÜAŞ Santralları,taskomur,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,EÜAŞ Santralları,asfaltitkomur,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,EÜAŞ Santralları,ithalkomur,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,EÜAŞ Santralları,fueloil,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,EÜAŞ Santralları,motorin,1.04,2026-12-09T13:31:25+03:00
+2026-12-08,EÜAŞ Santralları,nafta,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,EÜAŞ Santralları,lpg,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,EÜAŞ Santralları,atikisi,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,EÜAŞ Santralları,biyokutle,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,EÜAŞ Santralları,jeotermal,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,EÜAŞ Santralları,barajli,14377.7,2026-12-09T13:31:25+03:00
+2026-12-08,EÜAŞ Santralları,akarsu,75.38,2026-12-09T13:31:25+03:00
+2026-12-08,EÜAŞ Santralları,gunes,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,EÜAŞ Santralları,ruzgar,18.8,2026-12-09T13:31:25+03:00
+2026-12-08,İşletme Hakkı Devredilen Santrallar,dogalgaz,258.4,2026-12-09T13:31:25+03:00
+2026-12-08,İşletme Hakkı Devredilen Santrallar,lng,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,İşletme Hakkı Devredilen Santrallar,linyit,1355.0,2026-12-09T13:31:25+03:00
+2026-12-08,İşletme Hakkı Devredilen Santrallar,taskomur,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,İşletme Hakkı Devredilen Santrallar,asfaltitkomur,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,İşletme Hakkı Devredilen Santrallar,ithalkomur,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,İşletme Hakkı Devredilen Santrallar,fueloil,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,İşletme Hakkı Devredilen Santrallar,motorin,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,İşletme Hakkı Devredilen Santrallar,nafta,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,İşletme Hakkı Devredilen Santrallar,lpg,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,İşletme Hakkı Devredilen Santrallar,atikisi,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,İşletme Hakkı Devredilen Santrallar,biyokutle,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,İşletme Hakkı Devredilen Santrallar,jeotermal,15.0,2026-12-09T13:31:25+03:00
+2026-12-08,İşletme Hakkı Devredilen Santrallar,barajli,1006.505,2026-12-09T13:31:25+03:00
+2026-12-08,İşletme Hakkı Devredilen Santrallar,akarsu,642.715,2026-12-09T13:31:25+03:00
+2026-12-08,İşletme Hakkı Devredilen Santrallar,gunes,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,İşletme Hakkı Devredilen Santrallar,ruzgar,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Lisanssız Santrallar,dogalgaz,373.109,2026-12-09T13:31:25+03:00
+2026-12-08,Lisanssız Santrallar,lng,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Lisanssız Santrallar,linyit,14.385,2026-12-09T13:31:25+03:00
+2026-12-08,Lisanssız Santrallar,taskomur,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Lisanssız Santrallar,asfaltitkomur,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Lisanssız Santrallar,ithalkomur,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Lisanssız Santrallar,fueloil,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Lisanssız Santrallar,motorin,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Lisanssız Santrallar,nafta,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Lisanssız Santrallar,lpg,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Lisanssız Santrallar,atikisi,60.614,2026-12-09T13:31:25+03:00
+2026-12-08,Lisanssız Santrallar,biyokutle,83.347,2026-12-09T13:31:25+03:00
+2026-12-08,Lisanssız Santrallar,jeotermal,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Lisanssız Santrallar,barajli,1.4,2026-12-09T13:31:25+03:00
+2026-12-08,Lisanssız Santrallar,akarsu,37.38242,2026-12-09T13:31:25+03:00
+2026-12-08,Lisanssız Santrallar,gunes,26119.786971,2026-12-09T13:31:25+03:00
+2026-12-08,Lisanssız Santrallar,ruzgar,270.5224,2026-12-09T13:31:25+03:00
+2026-12-08,Serbest Üretim Şirketi Santralları,dogalgaz,19584.771,2026-12-09T13:31:25+03:00
+2026-12-08,Serbest Üretim Şirketi Santralları,lng,1.95,2026-12-09T13:31:25+03:00
+2026-12-08,Serbest Üretim Şirketi Santralları,linyit,7070.789,2026-12-09T13:31:25+03:00
+2026-12-08,Serbest Üretim Şirketi Santralları,taskomur,915.766,2026-12-09T13:31:25+03:00
+2026-12-08,Serbest Üretim Şirketi Santralları,asfaltitkomur,405.0,2026-12-09T13:31:25+03:00
+2026-12-08,Serbest Üretim Şirketi Santralları,ithalkomur,10465.65,2026-12-09T13:31:25+03:00
+2026-12-08,Serbest Üretim Şirketi Santralları,fueloil,229.612,2026-12-09T13:31:25+03:00
+2026-12-08,Serbest Üretim Şirketi Santralları,motorin,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Serbest Üretim Şirketi Santralları,nafta,4.736,2026-12-09T13:31:25+03:00
+2026-12-08,Serbest Üretim Şirketi Santralları,lpg,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Serbest Üretim Şirketi Santralları,atikisi,194.005,2026-12-09T13:31:25+03:00
+2026-12-08,Serbest Üretim Şirketi Santralları,biyokutle,2076.972,2026-12-09T13:31:25+03:00
+2026-12-08,Serbest Üretim Şirketi Santralları,jeotermal,1783.338,2026-12-09T13:31:25+03:00
+2026-12-08,Serbest Üretim Şirketi Santralları,barajli,8482.624,2026-12-09T13:31:25+03:00
+2026-12-08,Serbest Üretim Şirketi Santralları,akarsu,7664.259,2026-12-09T13:31:25+03:00
+2026-12-08,Serbest Üretim Şirketi Santralları,gunes,3501.428,2026-12-09T13:31:25+03:00
+2026-12-08,Serbest Üretim Şirketi Santralları,ruzgar,15495.246,2026-12-09T13:31:25+03:00
+2026-12-08,Yap İşlet Devret Santralları,dogalgaz,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Yap İşlet Devret Santralları,lng,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Yap İşlet Devret Santralları,linyit,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Yap İşlet Devret Santralları,taskomur,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Yap İşlet Devret Santralları,asfaltitkomur,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Yap İşlet Devret Santralları,ithalkomur,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Yap İşlet Devret Santralları,fueloil,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Yap İşlet Devret Santralları,motorin,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Yap İşlet Devret Santralları,nafta,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Yap İşlet Devret Santralları,lpg,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Yap İşlet Devret Santralları,atikisi,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Yap İşlet Devret Santralları,biyokutle,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Yap İşlet Devret Santralları,jeotermal,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Yap İşlet Devret Santralları,barajli,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Yap İşlet Devret Santralları,akarsu,16.0,2026-12-09T13:31:25+03:00
+2026-12-08,Yap İşlet Devret Santralları,gunes,0.0,2026-12-09T13:31:25+03:00
+2026-12-08,Yap İşlet Devret Santralları,ruzgar,0.0,2026-12-09T13:31:25+03:00
